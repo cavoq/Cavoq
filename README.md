@@ -14,7 +14,6 @@
 </p>
 
 <p align="center">
-  💬 <a href="https://matrix.to/#/@cavoq:matrix.org">@cavoq:matrix.org</a><br>
   📧 <a href="mailto:cavoq@proton.me">cavoq@proton.me</a>
 </p>
 
